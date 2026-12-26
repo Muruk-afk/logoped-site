@@ -3,42 +3,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Логопед Марина — Допомога у розвитку мовлення</title>
-    <!-- Підключаємо красиві шрифти з Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <title>Логопед Марина Білоус — Допомога у розвитку мовлення</title>
+    <meta name="description" content="Індивідуальні заняття з логопедом-дефектологом Мариною Білоус: постановка звуків, запуск мовлення, діагностика, підготовка до школи. Онлайн та офлайн.">
+    <meta name="theme-color" content="#F8C21C">
+
+    <!-- Відображення посилання в Telegram / Viber / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:title" content="Логопед Марина Білоус — Допомога у розвитку мовлення">
+    <meta property="og:description" content="Чисте та впевнене мовлення для вашої дитини. Індивідуальні заняття онлайн та офлайн.">
+
+    <!-- Іконка вкладки (емодзі, без окремого файлу) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗣️</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Навігація (Шапка сайту) -->
+    <a href="#about" class="skip-link">Перейти до змісту</a>
+
+    <!-- Навігація -->
     <header class="header">
         <div class="container nav-container">
-            <a href="#" class="logo">Логопед <span>Марина</span></a>
-            <nav class="nav">
+            <a href="#" class="logo">Логопед <span>Марина Білоус</span></a>
+            <nav class="nav" id="main-nav" aria-label="Головне меню">
                 <a href="#about">Про мене</a>
                 <a href="#services">Послуги</a>
                 <a href="#how">Як проходять заняття</a>
                 <a href="#contacts" class="btn-nav">Записатися</a>
             </nav>
-            <button class="burger" id="burger" aria-label="Меню">☰</button>
+            <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="main-nav">☰</button>
         </div>
     </header>
 
+    <main>
     <!-- Головний екран (Hero) -->
     <section class="hero">
         <div class="container hero-container">
             <div class="hero-text">
-                <h1>Чисте та впевнене мовлення для вашої дитини</h1>
-                <p>Індивідуальні заняття з логопедом в ігровій формі. Допомагаю дітям подолати мовленнєві труднощі легко, без стресу та з любов'ю.</p>
+                <span class="hero-badge">Індивідуальні заняття • Онлайн та офлайн</span>
+                <h1>Чисте та <span class="hl">впевнене</span> мовлення для вашої дитини</h1>
+                <p>Індивідуальні заняття з дипломованим логопедом-дефектологом. Допомагаю дітям подолати мовленнєві труднощі системно, без стресу та з підтримкою для батьків.</p>
                 <div class="hero-buttons">
                     <a href="#contacts" class="btn btn-primary">Записатися на діагностику</a>
                     <a href="#services" class="btn btn-secondary">Переглянути послуги</a>
                 </div>
             </div>
             <div class="hero-image">
-                <!-- Заміни src="photo.jpg" на реальне фото спеціаліста (поклади фото в цю ж папку) -->
+                <span class="letter letter-1" aria-hidden="true">М</span>
+                <span class="letter letter-2" aria-hidden="true">А</span>
+                <div class="blob">
+                <!-- Коли буде фото: видаліть блок .image-placeholder і розкоментуйте <img> -->
+                <!-- <img src="photo.jpg" alt="Білоус Марина Олександрівна — логопед-дефектолог" class="hero-photo" width="480" height="390"> -->
                 <div class="image-placeholder">
-                    <span>Тут буде фото<br>Білоус Марина Олександрівна<br>(напр. photo.jpg)</span>
+                    <span>Тут буде фото<br>Білоус Марина Олександрівна<br>(збережіть як photo.jpg у цій же папці)</span>
+                </div>
                 </div>
             </div>
         </div>
@@ -50,14 +72,14 @@
             <h2 class="section-title">Про мене</h2>
             <div class="about-grid">
                 <div class="about-card">
-                    <h3>[ІМ'Я ТА ПРІЗВИЩЕ]</h3>
+                    <h3>Білоус Марина Олександрівна</h3>
                     <p class="subtitle">Дипломований логопед-дефектолог</p>
-                    <p>Досвід роботи — <strong>[КІЛЬКІСТЬ] років</strong>. Працюю з дітьми від [ВІК, напр. 3] років та дорослими (якщо працює з дорослими). Моя мета — не просто «поставити» звуки, а закохати дитину в спілкування та подарувати їй впевненість у собі.</p>
+                    <p>Досвід роботи — <strong>[КІЛЬКІСТЬ] років</strong>. Працюю з дітьми від [ВІК, напр. 3] років. Моя мета — не просто «поставити» звуки, а вибудувати системну корекційну роботу, залучити дитину в спілкування та дати батькам зрозумілий план підтримки вдома.</p>
                     <ul class="about-list">
-                        <li>🎓 Освіта: [НАЗВА УНІВЕРСИТЕТУ ТА СПЕЦІАЛЬНІСТЬ]</li>
+                        <li>🎓 <strong>Освіта:</strong> [НАЗВА УНІВЕРСИТЕТУ ТА СПЕЦІАЛЬНІСТЬ]</li>
                         <li>📜 Постійно проходжу курси підвищення кваліфікації</li>
-                        <li>🤝 Індивідуальний підхід до кожної дитини</li>
-                        <li>📍 Формат: [Онлайн / Офлайн у місті ___]</li>
+                        <li>🤝 Індивідуальна програма під кожну дитину</li>
+                        <li>📍 <strong>Формат:</strong> [Онлайн / Офлайн у місті ___]</li>
                     </ul>
                 </div>
                 <div class="stats-grid">
@@ -67,11 +89,11 @@
                     </div>
                     <div class="stat-item">
                         <span class="stat-num">[Y]+</span>
-                        <span class="stat-label">задоволених учнів</span>
+                        <span class="stat-label">учнів пройшли курс</span>
                     </div>
                     <div class="stat-item">
                         <span class="stat-num">100%</span>
-                        <span class="stat-label">ігровий формат</span>
+                        <span class="stat-label">індивідуальний підхід</span>
                     </div>
                 </div>
             </div>
@@ -83,31 +105,32 @@
         <div class="container">
             <h2 class="section-title">Напрямки роботи</h2>
             <div class="cards-grid">
-                <div class="card">
-                    <div class="card-icon">🗣️</div>
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">🗣️</div>
                     <h3>Постановка звуків</h3>
                     <p>Корекція неправильної вимови (Р, Л, С, Ш, Ж та інші), автоматизація та введення звуків у повсякденне мовлення.</p>
-                    <span class="price">[ЦІНА] грн / заняття</span>
-                </div>
-                <div class="card">
-                    <div class="card-icon">🧩</div>
+                    <span class="price">[ЦІНА] грн / 45 хв</span>
+                </article>
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">🧩</div>
                     <h3>Запуск мовлення</h3>
                     <p>Робота з немовленнєвими дітьми, розширення словникового запасу, формування перших фраз та речень.</p>
-                    <span class="price">[ЦІНА] грн / заняття</span>
-                </div>
-                <div class="card">
-                    <div class="card-icon">🔍</div>
+                    <span class="price">[ЦІНА] грн / 45 хв</span>
+                </article>
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">🔍</div>
                     <h3>Логопедична діагностика</h3>
-                    <p>Первинна консультація, перевірка рівня розвитку мовлення дитини та складання індивідуального плану занять.</p>
-                    <span class="price">[ЦІНА] грн / 45-60 хв</span>
-                </div>
-                <div class="card">
-                    <div class="card-icon">📚</div>
+                    <p>Первинна консультація, оцінка рівня розвитку мовлення дитини та складання індивідуального плану корекції.</p>
+                    <span class="price">[ЦІНА] грн / 45–60 хв</span>
+                </article>
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">📚</div>
                     <h3>Підготовка до школи</h3>
                     <p>Розвиток фонематичного слуху, профілактика дисграфії та дислексії, навчання читання та зв'язного мовлення.</p>
-                    <span class="price">[ЦІНА] грн / заняття</span>
-                </div>
+                    <span class="price">[ЦІНА] грн / 45 хв</span>
+                </article>
             </div>
+            <p class="services-note">Логопедична діагностика має освітньо-корекційний характер і за потреби доповнює консультацію суміжних фахівців (невролога, ЛОРа, психолога).</p>
         </div>
     </section>
 
@@ -118,22 +141,22 @@
             <div class="steps-grid">
                 <div class="step">
                     <div class="step-num">1</div>
-                    <h4>Знайомство та діагностика</h4>
-                    <p>Проводимо першу зустріч, щоб оцінити мовлення та познайомити дитину з логопедом у дружній атмосфері.</p>
+                    <h3>Знайомство та діагностика</h3>
+                    <p>Проводимо першу зустріч, щоб оцінити мовлення та познайомити дитину з логопедом у спокійній атмосфері.</p>
                 </div>
                 <div class="step">
                     <div class="step-num">2</div>
-                    <h4>План занять</h4>
-                    <p>Разом з батьками узгоджуємо графік, частоту зустрічей (зазвичай 2 рази на тиждень) та цілі.</p>
+                    <h3>План занять</h3>
+                    <p>Разом з батьками узгоджуємо графік, частоту зустрічей (зазвичай 2 рази на тиждень) та конкретні цілі.</p>
                 </div>
                 <div class="step">
                     <div class="step-num">3</div>
-                    <h4>Цікаві уроки</h4>
-                    <p>Займаємося в ігровій формі, використовуючи артикуляційну гімнастику, дихальні вправи та дидактичні ігри.</p>
+                    <h3>Системні уроки</h3>
+                    <p>Займаємося в доступній формі, поєднуючи артикуляційну гімнастику, дихальні вправи та дидактичні ігри.</p>
                 </div>
                 <div class="step">
                     <div class="step-num">4</div>
-                    <h4>Результат та підтримка</h4>
+                    <h3>Результат та підтримка</h3>
                     <p>Ви отримуєте прості рекомендації для дому, щоб швидше закріпити чисту вимову.</p>
                 </div>
             </div>
@@ -144,35 +167,48 @@
     <section id="contacts" class="section contacts">
         <div class="container contacts-container">
             <div class="contacts-info">
-                <h2 class="section-title" style="text-align: left;">Зв'яжіться зі мною</h2>
-                <p>Маєте запитання або хочете записатися на діагностику? Напишіть мені в месенджер або зателефонуйте!</p>
-                
+                <h2 class="section-title section-title-left">Зв'яжіться зі мною</h2>
+                <p>Маєте запитання або хочете записатися на діагностику? Напишіть у зручний месенджер, зателефонуйте або залиште заявку у формі.</p>
+
                 <div class="contact-links">
-                    <!-- Встав реальний номер телефону замість 380XXXXXXXXX -->
                     <a href="tel:+380XXXXXXXXX" class="contact-item">📞 +38 (0XX) XXX-XX-XX</a>
-                    <a href="https://t.me/[ТЕЛЕГРАМ_НІК]" target="_blank" class="contact-item">✈️ Telegram: @[ТЕЛЕГРАМ_НІК]</a>
+                    <a href="https://t.me/[ТЕЛЕГРАМ_НІК]" target="_blank" rel="noopener" class="contact-item">✈️ Telegram: @[ТЕЛЕГРАМ_НІК]</a>
                     <a href="viber://chat?number=%2B380XXXXXXXXX" class="contact-item">💬 Viber</a>
-                    <a href="https://instagram.com/[ІНСТАГРАМ_НІК]" target="_blank" class="contact-item">📸 Instagram: @[ІНСТАГРАМ_НІК]</a>
+                    <a href="https://instagram.com/[ІНСТАГРАМ_НІК]" target="_blank" rel="noopener" class="contact-item">📸 Instagram: @[ІНСТАГРАМ_НІК]</a>
                     <div class="contact-item">📍 [МІСТО, ВУЛИЦЯ, АБО "ОНЛАЙН"]</div>
                 </div>
             </div>
 
-            <!-- Проста форма заявки (показує повідомлення через JS) -->
-            <form class="contact-form" id="contactForm">
+            <form class="contact-form" id="contactForm" novalidate>
                 <h3>Залишити заявку</h3>
-                <input type="text" id="name" placeholder="Ваше ім'я" required>
-                <input type="tel" id="phone" placeholder="Ваш номер телефону" required>
-                <textarea id="message" rows="3" placeholder="Вік дитини та коротко про запит (необов'язково)"></textarea>
-                <button type="submit" class="btn btn-primary" style="width: 100%;">Надіслати заявку</button>
-                <p id="formMessage" class="form-message"></p>
+
+                <label class="form-label" for="name">Ваше ім'я</label>
+                <input type="text" id="name" name="name" placeholder="Наприклад, Олена" autocomplete="given-name" required>
+
+                <label class="form-label" for="phone">Номер телефону</label>
+                <input type="tel" id="phone" name="phone" placeholder="+38 (0XX) XXX-XX-XX" autocomplete="tel" inputmode="tel" required>
+
+                <label class="form-label" for="message">Вік дитини та короткий запит (необов'язково)</label>
+                <textarea id="message" name="message" rows="3" placeholder="Наприклад, 5 років, складно вимовляє звук Р"></textarea>
+
+                <!-- Пастка для спам-ботів: люди це поле не бачать -->
+                <div class="hp" aria-hidden="true">
+                    <label for="website">Не заповнюйте це поле</label>
+                    <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">Надіслати заявку</button>
+                <p class="form-note">Надсилаючи заявку, ви погоджуєтесь на обробку ваших контактних даних лише для зв'язку з вами.</p>
+                <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
             </form>
         </div>
     </section>
+    </main>
 
-    <!-- Підвал (Footer) -->
+    <!-- Футер -->
     <footer class="footer">
         <div class="container">
-            <p>© 2026 Логопед [ІМ'Я ТА ПРІЗВИЩЕ]. Усі права захищено.</p>
+            <p>© 2026 Логопед Білоус Марина Олександрівна. Усі права захищено.</p>
         </div>
     </footer>
 
